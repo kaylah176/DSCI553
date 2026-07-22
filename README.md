@@ -41,18 +41,48 @@ Graduate-level course on algorithms and techniques for mining massive datasets, 
 - **Clustering:** algorithms for clustering at scale
 - **Web-scale applications:** online advertising / ad-matching systems
 
-## Assessments & Grading
+## What I Learned — Detailed Breakdown
 
-| Component | Weight |
-|---|---|
-| Quizzes (weekly; 2 lowest dropped) | 30% |
-| Homework (5–6 assignments) | 42% |
-| Comprehensive Exam | 20% |
-| Data Mining Competition Project | 8% |
+### 1. Distributed Computing Foundations
+- Large-scale file systems (e.g., GFS/HDFS-style design) and why single-machine processing breaks down at scale
+- **MapReduce** programming model: map/shuffle/reduce, fault tolerance, use cases and limitations
+- **Apache Spark**: in-memory distributed computing, RDDs/DataFrames, why Spark improves on classic MapReduce
+- Writing distributed data-processing jobs in **pySpark** (and optionally Scala)
 
-- **Homework:** Individual assignments implemented in pySpark, submitted/graded via Vocareum, checked for plagiarism/similarity. Up to 1 week late allowed (−20%); 5 free late days total.
-- **Competition Project:** Build an advanced recommendation system, competing to minimize recommendation error against classmates; top performers earn bonuses (extra credit / recommendation letters).
-- **Comprehensive Exam:** Cumulative, covers all course material (no midterm).
+### 2. Frequent Pattern & Association Rule Mining
+- Frequent itemset mining at scale (Apriori-style approaches, handling data too large for memory)
+- Generating and evaluating association rules (support, confidence, lift)
+- Market-basket-style analysis for large transactional datasets
+
+### 3. Similarity & Near-Duplicate Detection
+- **Shingling**: representing documents/sets as characteristic shingles
+- **MinHashing**: compact signatures for estimating Jaccard similarity
+- **Locality-Sensitive Hashing (LSH)**: efficient approximate nearest-neighbor / similar-item search at scale
+
+### 4. Recommendation Systems
+- **Content-based filtering**: building item/user profiles, matching on features
+- **Collaborative filtering**: user-user and item-item approaches, matrix factorization concepts
+- Evaluating recommender performance and error metrics (relevant to the course's recommendation competition)
+
+### 5. Graph & Network Analysis
+- Analyzing massive graphs / social networks: structural properties, communities
+- **Link analysis**: PageRank-style algorithms, computing importance/centrality at web scale
+- Handling graphs too large to fit in memory
+
+### 6. Mining Data Streams
+- Algorithms for processing data under strict memory and single-pass constraints
+- Sampling, counting, and filtering techniques for streaming data (e.g., Bloom filters, counting distinct elements, moment estimation)
+
+### 7. Clustering at Scale
+- Clustering algorithms adapted for massive datasets where standard methods (e.g., k-means as normally implemented) don't scale directly
+
+### 8. Web-Scale Applications
+- **Web advertising / ad-matching**: online algorithms for matching ads to users under real-time constraints
+
+### Practical/Engineering Skills
+- Building and debugging distributed data pipelines in a Unix environment
+- Translating data mining algorithms from theory into working, scalable pySpark implementations
+- Working with real, large-scale datasets end-to-end — from raw data to a deployed recommendation system
 
 ## Format
 Lecture-based with strong participation encouragement, weekly readings assigned ahead of class, all materials (slides, readings, homework) posted online. Assignments run in a Unix environment via Vocareum.
