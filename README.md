@@ -27,9 +27,8 @@ Graduate-level course on algorithms and techniques for mining massive datasets, 
 | 11 | Link Analysis I |
 | 12 | Link Analysis II |
 | 13 | Web advertising |
-| 14 | *No class — Thanksgiving* |
-| 15 | Comprehensive exam |
-| 16 | Data Mining Competition project due |
+| 14 | Comprehensive exam |
+| 15 | Data Mining Competition project due |
 
 ## Core Algorithmic Areas
 - **Distributed computing:** MapReduce, large-scale file systems, Spark
