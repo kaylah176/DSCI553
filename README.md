@@ -10,9 +10,9 @@ Graduate-level course on algorithms and techniques for mining massive datasets, 
 
 **Primary text:** *Mining of Massive Datasets* (Rajaraman, Leskovec & Ullman), Cambridge University Press — [free online](http://infolab.stanford.edu/~ullman/mmds.html)
 
-## Topics Covered (by week)
+## Topics Covered (in order)
 
-| Week | Topic |
+| Topic |
 |---|---|
 | 1 | Introduction to Data Mining; MapReduce fundamentals |
 | 2 | MapReduce (cont.); Introduction to Spark |
@@ -20,15 +20,14 @@ Graduate-level course on algorithms and techniques for mining massive datasets, 
 | 4 | Finding similar items: Shingling, MinHashing, Locality-Sensitive Hashing (LSH) |
 | 5 | Recommendation systems: content-based & collaborative filtering |
 | 6 | Recommendation systems (cont.) |
-| 7 | *No class — Fall Recess* |
-| 8 | Analysis of massive graphs / social networks (I & II) |
-| 9 | Mining data streams |
-| 10 | Clustering massive data; Link analysis (intro) |
-| 11 | Link Analysis I |
-| 12 | Link Analysis II |
-| 13 | Web advertising |
-| 14 | Comprehensive exam |
-| 15 | Data Mining Competition project due |
+| 7 | Analysis of massive graphs / social networks (I & II) |
+| 8 | Mining data streams |
+| 9 | Clustering massive data; Link analysis (intro) |
+| 10 | Link Analysis I |
+| 11 | Link Analysis II |
+| 12 | Web advertising |
+| 13 | Comprehensive exam |
+| 14 | Data Mining Competition project due |
 
 ## Core Algorithmic Areas
 - **Distributed computing:** MapReduce, large-scale file systems, Spark
