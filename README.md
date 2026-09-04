@@ -12,7 +12,7 @@ Graduate-level course on algorithms and techniques for mining massive datasets, 
 
 ## Topics Covered (in order)
 
-| Topic |
+| # | Topic |
 |---|---|
 | 1 | Introduction to Data Mining; MapReduce fundamentals |
 | 2 | MapReduce (cont.); Introduction to Spark |
